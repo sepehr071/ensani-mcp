@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sepehr071/ensani-mcp",
+  "title": "Ensani Humanities Research",
+  "description": "Search Persian humanities papers on Ensani and explore authors, subjects and journal issues.",
+  "repository": {
+    "url": "https://github.com/sepehr071/ensani-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/sepehr071/ensani-mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "ensani-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ENSANI_MCP_PROXY",
+          "description": "Optional HTTP proxy URL for Ensani. System proxy settings are ignored.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
